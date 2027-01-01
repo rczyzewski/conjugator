@@ -73,7 +73,7 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.46.4",
     "vite": "^7.2.4",
-    "vitest": "^4.0.0-beta.17",
+    "vitest": "^4.1.11",
     "vitest-browser-react": "v2.0.0-beta.4 "
   }
 }
